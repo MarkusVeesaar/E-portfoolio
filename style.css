@@ -57,7 +57,7 @@
 }
 .About-me-div-left{
     box-sizing: border-box;
-    padding-top: 40px;
+    padding-top: 90px;
     width: 40%;
     height: 100%;
     display: flex;
@@ -88,7 +88,19 @@
   padding-top: 60px;
   font-size: 60px;
   font-family: 'Courier New', Courier, monospace;
-
+}
+.About-me-div-right p{
+  padding-left: 50px;
+  font-size: 25px;
+}
+.about-me-div-skills{
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  padding-top: 40px;
+}
+.about-me-div-skills div{
+  text-align: center;
 }
 
 .Projects-div{
