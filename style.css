@@ -86,7 +86,7 @@
 }
 .About-me-div-right h1{
   padding-top: 60px;
-  font-size: 50px;
+  font-size: 60px;
   font-family: 'Courier New', Courier, monospace;
 
 }
@@ -112,16 +112,23 @@
   margin-top: 50px;
   display: flex;
   flex-direction: row;
-  background-color: aliceblue;
-  width: 80%;
+  background-color: rgb(32, 32, 32);
+  width: 70%;
+}
+.Projects-div-div div{
+  margin-left: 40px;
 }
 .Projects-div-div img{
-  width: 200px;
+  width: 300px;
   height: 200px;
 }
 .Project-text{
   display: flex;
   flex-direction: column;
+}
+.Project-text h1,p{
+  margin-top: 0px;
+  margin-right: 40px;
 }
 .Experience-div{
   background-color: red;
